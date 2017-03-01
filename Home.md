@@ -1,5 +1,5 @@
 開発環境
-Windows 10
+- Windows 10
 - spyder
 - Python 3.5.2 :: Anaconda custom (64-bit)
 - opencv 3.1.0
