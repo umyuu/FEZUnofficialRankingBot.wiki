@@ -4,6 +4,4 @@
 
 ├ [dev/](https://github.com/umyuu/FEZUnofficialRankingBot/tree/dev)             … edit source code branch.
 
-└ [Edit-README.md/](https://github.com/umyuu/FEZUnofficialRankingBot/tree/Edit-README.md)  … documented & tools branch.
-
 └ other branch
